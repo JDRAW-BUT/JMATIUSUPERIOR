@@ -1,0 +1,43 @@
+body {
+  background-color: black;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+h1 {
+  color: white;
+  font-size: 3em;
+  text-shadow: 2px 2px 8px red;
+  animation: glitch 1s infinite;
+  margin-bottom: 40px;
+}
+
+input[type="button"] {
+  background-color: black;
+  color: white;
+  border: 2px solid red;
+  padding: 15px 30px;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+input[type="button"]:hover {
+  background-color: red;
+  color: black;
+  box-shadow: 0 0 10px red;
+}
+
+/* Glitch effect */
+@keyframes glitch {
+  0% { text-shadow: 2px 2px red; }
+  25% { text-shadow: -2px 2px blue; }
+  50% { text-shadow: 2px -2px lime; }
+  75% { text-shadow: -2px -2px magenta; }
+  100% { text-shadow: 2px 2px red; }
+}
